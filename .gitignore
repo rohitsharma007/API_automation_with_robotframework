@@ -1,0 +1,22 @@
+# OS files
+.DS_Store
+
+# Python caches and environments
+__pycache__/
+.pytest_cache/
+venv/
+.venv/
+
+# IDE / editor
+.idea/
+.vscode/
+
+# Robot Framework reports
+reports/
+
+# Byte-compiled / compiled / temporary files
+*.pyc
+*.pyo
+*.pyd
+*.swp
+*.swo
