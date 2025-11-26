@@ -14,17 +14,6 @@ A simple, clear Robot Framework suite that validates the public API `https://jso
 - Python 3.9+
 - Robot Framework with `RequestsLibrary`
 
-## Project Structure
-```
-.
-├── README.md
-├── pytest.ini
-├── requirements.txt
-└── tests/
-    ├── conftest.py       # Shared fixtures (base_url, HTTP session)
-    └── test_posts_api.py # Tests for /posts endpoint
-```
-
 ## Setup
 1. Create and activate a virtual environment (recommended):
    - macOS/Linux:
